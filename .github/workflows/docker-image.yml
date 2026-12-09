@@ -28,7 +28,7 @@ jobs:
     - name: Build Docker Image
       run: |
         docker build . -t andrescanulb/docker-graphql:0.0.2
-        docker build . -t andrescanulb/docker-graphql:latest .
+        docker build . -t andrescanulb/docker-graphql:latest
 
     - name: Push Docker Image
       run: |
